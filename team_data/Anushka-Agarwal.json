@@ -1,17 +1,37 @@
 {
-"student_name": "Anushka Agrawal",
-"weeks": {
-"2026-W46": {
-"form_number": 3,
-"lines_added": 198,
-"lines_deleted": 20,
-"commit_logs": [
+  "student_name": "Anushka Agrawal",
+  "weeks": {
+    "2026-W52": {
+      "form_number": 3,
+      "lines_added": 868,
+      "lines_deleted": 57,
+      "commit_logs": [
         {
-        "date": "2026-09-25",
-        "hash": "i5i5t6m9",
-        "message": "Map's Media handling"
+          "date": "2026-10-31",
+          "hash": "a7d3f91",
+          "message": "Test report submission workflow and input validation scenarios"
+        },
+        {
+          "date": "2026-11-07",
+          "hash": "c2e8b46",
+          "message": "Add test cases for media upload and API error handling"
+        },
+        {
+          "date": "2026-11-13",
+          "hash": "f5a1d83",
+          "message": "Validate Gemini AI response structure and issue categorization results"
+        },
+        {
+          "date": "2026-11-20",
+          "hash": "3b9c7e2",
+          "message": "Test Firebase report persistence and status update integration"
+        },
+        {
+          "date": "2026-11-26",
+          "hash": "e6d4a82",
+          "message": "Perform end-to-end testing of report submission and issue tracking workflow"
         }
-]
-}
-}
+      ]
+    }
+  }
 }

@@ -1,17 +1,32 @@
 {
-"student_name": "Anmol Gupta",
-"weeks": {
-"2026-W46": {
-"form_number": 3,
-"lines_added": 145,
-"lines_deleted": 12,
-"commit_logs": [
+  "student_name": "Anmol Gupta",
+  "weeks": {
+    "2026-W52": {
+      "form_number": 3,
+      "lines_added": 723,
+      "lines_deleted": 11,
+      "commit_logs": [
         {
-        "date": "2026-10-28",
-        "hash": "o9i4y7u",
-        "message": "Geographical setup"
+          "date": "2026-10-30",
+          "hash": "8f2a6c1",
+          "message": "Add report submission API validation"
+        },
+        {
+          "date": "2026-11-06",
+          "hash": "c4e91b7",
+          "message": "Integrate report data persistence with Firestore"
+        },
+        {
+          "date": "2026-11-14",
+          "hash": "2a7d5e9",
+          "message": "Handle structured AI analysis responses in backend"
+        },
+        {
+          "date": "2026-11-22",
+          "hash": "d91b3f6",
+          "message": "Improve report retrieval and department filtering"
         }
-]
-}
-}
+      ]
+    }
+  }
 }

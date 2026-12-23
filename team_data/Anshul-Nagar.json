@@ -1,17 +1,37 @@
 {
-"student_name": "Anshul Nagar",
-"weeks": {
-"2026-W46": {
-"form_number": 3,
-"lines_added": 156,
-"lines_deleted": 121,
-"commit_logs": [
-{
-        "date": "2026-10-27",
-        "hash": "i9d7w4t6",
-        "message": "Setting up the Location and Map UI"
-      }
-    ]
+  "student_name": "Anshul Nagar",
+  "weeks": {
+    "2026-W52": {
+      "form_number": 3,
+      "lines_added": 586,
+      "lines_deleted": 121,
+      "commit_logs": [
+        {
+          "date": "2026-10-30",
+          "hash": "8c4f2a1",
+          "message": "Refine citizen report form layout and input validation states"
+        },
+        {
+          "date": "2026-11-06",
+          "hash": "b7e91d3",
+          "message": "Improve media upload and issue category selection components"
+        },
+        {
+          "date": "2026-11-13",
+          "hash": "3a6d8f2",
+          "message": "Integrate AI analysis results into report preview interface"
+        },
+        {
+          "date": "2026-11-19",
+          "hash": "e5c2b71",
+          "message": "Implement map markers and report detail popup UI"
+        },
+        {
+          "date": "2026-11-25",
+          "hash": "6f9a4c8",
+          "message": "Fix map filter interactions and responsive UI issues"
+        }
+      ]
     }
   }
 }
